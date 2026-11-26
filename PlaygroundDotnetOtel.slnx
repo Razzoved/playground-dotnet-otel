@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/OtelDemoService/OtelDemoService.csproj" />
+  <Project Path="tests/OtelDemoService.IntegrationTests/OtelDemoService.IntegrationTests.csproj" />
+</Solution>
